@@ -101,7 +101,8 @@ nav {
   transition: color 0.2s;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
   color: var(--text);
 }
 
@@ -139,7 +140,7 @@ nav {
 }
 
 .hero-subtitle {
-  font-size: px;
+  font-size: 14px;
   color: var(--text-muted);
   max-width: 420px;
   line-height: 1.85;
@@ -208,12 +209,6 @@ nav {
   font-weight: 500;
 }
 
-/* Divider */
-.post-divider {
-  width: 24px;
-  height: 1px;
-  background: var(--border);
-}
 
 /* Imagen */
 .post-card-img {
@@ -299,10 +294,6 @@ nav {
   transform: translateX(4px);
 }
 
-a.post-card{
-    cursor: pointer;
-    display: flex;
-}
 /* === PÁGINA DE ENTRADA === */
 .entry-header {
   max-width: 1100px;
